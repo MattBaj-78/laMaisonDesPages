@@ -1,0 +1,261 @@
+[
+  {
+    "id": "auteur-001",
+    "name": "Élise Moreau",
+    "country": "France",
+    "birthYear": 1985,
+    "bio": "Écrivaine et jardinière du dimanche, Élise Moreau aime les histoires où le merveilleux pousse entre les lignes du quotidien."
+  },
+  {
+    "id": "auteur-002",
+    "name": "Gabriel Lenoir",
+    "country": "Belgique",
+    "birthYear": 1978,
+    "bio": "Ancien géographe, il parcourt les littoraux à la recherche de lieux qui n'existent sur aucune carte officielle."
+  },
+  {
+    "id": "auteur-003",
+    "name": "Camille Dumas",
+    "country": "France",
+    "birthYear": 1991,
+    "bio": "Camille Dumas écrit des sagas familiales pleines de lumière, de silences et de repas qui s'éternisent."
+  },
+  {
+    "id": "auteur-004",
+    "name": "Nora Benali",
+    "country": "Suisse",
+    "birthYear": 1982,
+    "bio": "Astrophysicienne de formation, Nora Benali mêle dans ses romans les grandes questions du cosmos aux petites choses humaines."
+  },
+  {
+    "id": "auteur-005",
+    "name": "Thomas Vignal",
+    "country": "France",
+    "birthYear": 1971,
+    "bio": "Historien et passionné d'archives, il aime exhumer les secrets que les vieilles maisons gardent précieusement."
+  },
+  {
+    "id": "auteur-006",
+    "name": "Maëlle Rivière",
+    "country": "Canada",
+    "birthYear": 1988,
+    "bio": "Née près des forêts boréales, Maëlle Rivière raconte des voyages où le paysage est toujours un personnage à part entière."
+  },
+  {
+    "name": "Naveen",
+    "country": "Italie",
+    "birthYear": 1905,
+    "bio": "Cet auteur d'origine étrangère dénonce les inégalités sociales tout au long de sa vie",
+    "id": "auteur-873200e8-191b-489c-ba15-3428e0eebbbd"
+  },
+  {
+    "id": "auteur-007",
+    "name": "Salomé Ardent",
+    "country": "France",
+    "birthYear": 1993,
+    "bio": "Salomé Ardent écrit des histoires de famille et de seconde chance, baignées par la lumière du sud."
+  },
+  {
+    "id": "auteur-008",
+    "name": "Idriss Bellanger",
+    "country": "Maroc",
+    "birthYear": 1981,
+    "bio": "Romancier et voyageur, il aime les villes qui changent de visage à la nuit tombée."
+  },
+  {
+    "id": "auteur-009",
+    "name": "Jeanne Valois",
+    "country": "France",
+    "birthYear": 1966,
+    "bio": "Ses romans historiques redonnent une voix aux femmes et aux gestes oubliés."
+  },
+  {
+    "id": "auteur-010",
+    "name": "Louise Kermor",
+    "country": "France",
+    "birthYear": 1995,
+    "bio": "Louise Kermor observe les petits riens du quotidien et en fait de grandes aventures intimes."
+  },
+  {
+    "id": "auteur-011",
+    "name": "Elias Haddad",
+    "country": "Liban",
+    "birthYear": 1987,
+    "bio": "Ingénieur devenu auteur, il imagine des futurs où la technologie rapproche les êtres."
+  },
+  {
+    "id": "auteur-012",
+    "name": "Anaïs Soler",
+    "country": "Espagne",
+    "birthYear": 1976,
+    "bio": "Elle compose des intrigues délicates au fil des ports, des ruelles et des souvenirs."
+  },
+  {
+    "id": "auteur-013",
+    "name": "Hélène Okafor",
+    "country": "France",
+    "birthYear": 1989,
+    "bio": "Hélène Okafor invente des récits jeunesse où la curiosité devient le meilleur des superpouvoirs."
+  },
+  {
+    "id": "auteur-014",
+    "name": "Milo Sato",
+    "country": "Canada",
+    "birthYear": 1992,
+    "bio": "Illustrateur et poète, il explore les liens entre les paysages, les saisons et la mémoire."
+  },
+  {
+    "id": "auteur-015",
+    "name": "Inès Cormier",
+    "country": "France",
+    "birthYear": 1970,
+    "bio": "Essayiste, elle rassemble des idées simples pour habiter le monde avec attention."
+  },
+  {
+    "id": "auteur-016",
+    "name": "Arthur Valette",
+    "country": "Belgique",
+    "birthYear": 1984,
+    "bio": "Amateur d'énigmes et de vieux trains, il signe des polars à l'atmosphère feutrée."
+  },
+  {
+    "id": "auteur-017",
+    "name": "Yara Fontaine",
+    "country": "Guadeloupe",
+    "birthYear": 1990,
+    "bio": "Ses albums et romans jeunesse célèbrent les îles, les amitiés et les grandes découvertes."
+  },
+  {
+    "id": "auteur-018",
+    "name": "Émile Castellan",
+    "country": "France",
+    "birthYear": 1962,
+    "bio": "Émile Castellan écrit avec tendresse sur les villages, les saisons et les gens qui les font vivre."
+  },
+  {
+    "id": "auteur-019",
+    "name": "Tess Harrow",
+    "country": "Irlande",
+    "birthYear": 1986,
+    "bio": "Elle aime les maisons anciennes, les récits fantastiques et les secrets qui prennent leur temps."
+  },
+  {
+    "id": "auteur-020",
+    "name": "Noé Lambert",
+    "country": "France",
+    "birthYear": 1998,
+    "bio": "Noé Lambert prête attention aux voix discrètes et aux chemins que l'on n'avait pas prévus."
+  },
+  {
+    "id": "auteur-021",
+    "name": "Mina Laurent",
+    "country": "France",
+    "birthYear": 1979,
+    "bio": "Autrice et documentaliste, elle collectionne les témoignages et les fragments de vie."
+  },
+  {
+    "id": "auteur-022",
+    "name": "Louis Armand",
+    "country": "Canada",
+    "birthYear": 1969,
+    "bio": "Dramaturge, il écrit des pièces où les silences comptent autant que les répliques."
+  },
+  {
+    "id": "auteur-023",
+    "name": "Sacha Perret",
+    "country": "France",
+    "birthYear": 1983,
+    "bio": "Sacha Perret parcourt les territoires à pied et en rapporte des récits pleins de rencontres."
+  },
+  {
+    "id": "auteur-024",
+    "name": "Lila Deschamps",
+    "country": "France",
+    "birthYear": 2001,
+    "bio": "Poétesse engagée, elle cherche des mots justes pour parler d'avenir et de solidarité."
+  },
+  {
+    "id": "auteur-025",
+    "name": "Léonora Vidal",
+    "country": "France",
+    "birthYear": 1974,
+    "bio": "Cheffe et autrice, elle raconte les souvenirs qui se transmettent autour d'une table."
+  },
+  {
+    "id": "auteur-026",
+    "name": "Karim Azzouz",
+    "country": "Algérie",
+    "birthYear": 1980,
+    "bio": "Historien du patrimoine, il donne la parole aux lieux et aux traces que le temps a laissées."
+  },
+  {
+    "id": "auteur-027",
+    "name": "Pauline Sorel",
+    "country": "France",
+    "birthYear": 1991,
+    "bio": "Pauline Sorel imagine des intrigues à suspense au cœur de décors familiers."
+  },
+  {
+    "id": "auteur-028",
+    "name": "Marin Leduc",
+    "country": "France",
+    "birthYear": 1986,
+    "bio": "Coach et chroniqueur, il explore avec simplicité les chemins du changement personnel."
+  },
+  {
+    "id": "auteur-029",
+    "name": "Aïcha Rahmani",
+    "country": "Maroc",
+    "birthYear": 1978,
+    "bio": "Ses romans d'aventure prennent le large entre les côtes, les îles et les histoires de famille."
+  },
+  {
+    "id": "auteur-030",
+    "name": "Victor Lemaire",
+    "country": "France",
+    "birthYear": 1965,
+    "bio": "Conteur passionné, il réinvente les légendes locales pour les lecteurs d'aujourd'hui."
+  },
+  {
+    "id": "auteur-031",
+    "name": "Camille N'Diaye",
+    "country": "Sénégal",
+    "birthYear": 1994,
+    "bio": "Photographe et autrice, elle cherche la poésie dans les objets, les couleurs et les gestes."
+  },
+  {
+    "id": "auteur-032",
+    "name": "Édouard Pons",
+    "country": "France",
+    "birthYear": 1972,
+    "bio": "Urbaniste de métier, il écrit sur les villes, leurs habitants et les idées qui les transforment."
+  },
+  {
+    "id": "auteur-033",
+    "name": "Salma El Idrissi",
+    "country": "Maroc",
+    "birthYear": 1988,
+    "bio": "Elle mêle cuisine, récits de voyage et souvenirs dans des histoires généreuses."
+  },
+  {
+    "id": "auteur-034",
+    "name": "Alban Ferrand",
+    "country": "France",
+    "birthYear": 1969,
+    "bio": "Romancier et chercheur, il fait revivre le quotidien des époques révolues."
+  },
+  {
+    "id": "auteur-035",
+    "name": "Roxane Noël",
+    "country": "Haïti",
+    "birthYear": 1985,
+    "bio": "Roxane Noël construit des thrillers psychologiques où chaque détail compte."
+  },
+  {
+    "id": "auteur-036",
+    "name": "Maud Lefèvre",
+    "country": "France",
+    "birthYear": 1990,
+    "bio": "Maud écrit des essais accessibles sur le bien-être, l'attention et les petits pas du quotidien."
+  }
+]

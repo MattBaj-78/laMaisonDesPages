@@ -1,0 +1,158 @@
+[
+  {
+    "id": "genre-001",
+    "name": "Littérature générale",
+    "description": "Des récits singuliers pour regarder le monde autrement.",
+    "color": "#c78557"
+  },
+  {
+    "id": "genre-002",
+    "name": "Aventure",
+    "description": "Des horizons lointains et des chemins inattendus.",
+    "color": "#71876c"
+  },
+  {
+    "id": "genre-003",
+    "name": "Roman historique",
+    "description": "Des histoires ancrées dans les plis du temps.",
+    "color": "#a67852"
+  },
+  {
+    "id": "genre-004",
+    "name": "Science-fiction",
+    "description": "Des futurs possibles, des mondes à inventer.",
+    "color": "#7881a0"
+  },
+  {
+    "id": "genre-005",
+    "name": "Policier & mystère",
+    "description": "Des énigmes à résoudre et des secrets à dénouer.",
+    "color": "#8f6e70"
+  },
+  {
+    "id": "genre-006",
+    "name": "Fantasy",
+    "description": "Des mondes imaginaires, peuplés de merveilles.",
+    "color": "#8a769b"
+  },
+  {
+    "id": "genre-007",
+    "name": "Poésie contemporaine",
+    "description": "Des mots brefs, des images neuves et des émotions à hauteur de cœur.",
+    "color": "#a87992"
+  },
+  {
+    "id": "genre-008",
+    "name": "Romance",
+    "description": "Des rencontres, des liens inattendus et des histoires d'amour.",
+    "color": "#bd7c78"
+  },
+  {
+    "id": "genre-009",
+    "name": "Nouvelles",
+    "description": "Des récits courts qui ouvrent de grandes fenêtres.",
+    "color": "#8b8067"
+  },
+  {
+    "id": "genre-010",
+    "name": "Essai",
+    "description": "Des idées à parcourir pour mieux comprendre le monde.",
+    "color": "#738b89"
+  },
+  {
+    "id": "genre-011",
+    "name": "Théâtre",
+    "description": "Des voix, des scènes et des histoires à faire vivre.",
+    "color": "#a06c54"
+  },
+  {
+    "id": "genre-012",
+    "name": "Littérature jeunesse",
+    "description": "Des aventures pour les jeunes lecteurs et les grands curieux.",
+    "color": "#7f9570"
+  },
+  {
+    "id": "genre-013",
+    "name": "Bande dessinée",
+    "description": "Des histoires en images, entre bulles et coups de crayon.",
+    "color": "#c28b4f"
+  },
+  {
+    "id": "genre-014",
+    "name": "Voyage & exploration",
+    "description": "Des carnets de route pour partir sans quitter son fauteuil.",
+    "color": "#64877d"
+  },
+  {
+    "id": "genre-015",
+    "name": "Nature & écologie",
+    "description": "Des récits attentifs au vivant et aux paysages qui nous entourent.",
+    "color": "#72855c"
+  },
+  {
+    "id": "genre-016",
+    "name": "Humour",
+    "description": "De l'esprit et de la légèreté pour voir la vie autrement.",
+    "color": "#bb9459"
+  },
+  {
+    "id": "genre-017",
+    "name": "Biographie & mémoires",
+    "description": "Des parcours singuliers racontés de l'intérieur.",
+    "color": "#897b6d"
+  },
+  {
+    "id": "genre-018",
+    "name": "Fantastique",
+    "description": "Quand le quotidien bascule doucement vers l'étrange.",
+    "color": "#7d7899"
+  },
+  {
+    "id": "genre-019",
+    "name": "Cuisine & gastronomie",
+    "description": "Des recettes, des tables et des histoires à partager.",
+    "color": "#b17b50"
+  },
+  {
+    "id": "genre-020",
+    "name": "Histoire & patrimoine",
+    "description": "Explorer les époques et les traces qui nous relient au passé.",
+    "color": "#8f795c"
+  },
+  {
+    "id": "genre-021",
+    "name": "Thriller",
+    "description": "Des mystères haletants et des secrets qui se resserrent.",
+    "color": "#725d68"
+  },
+  {
+    "id": "genre-022",
+    "name": "Développement personnel",
+    "description": "Des pistes concrètes pour avancer à son propre rythme.",
+    "color": "#71877e"
+  },
+  {
+    "id": "genre-023",
+    "name": "Aventure maritime",
+    "description": "Cap sur les océans, les îles et les grands départs.",
+    "color": "#5c8290"
+  },
+  {
+    "id": "genre-024",
+    "name": "Contes & légendes",
+    "description": "Des récits merveilleux inspirés des traditions et des imaginaires.",
+    "color": "#927b9c"
+  },
+  {
+    "id": "genre-025",
+    "name": "Arts & photographie",
+    "description": "Des livres pour regarder, créer et s'inspirer.",
+    "color": "#a66f67"
+  },
+  {
+    "id": "genre-026",
+    "name": "Documentaire & société",
+    "description": "Comprendre les enjeux d'aujourd'hui à travers des récits accessibles.",
+    "color": "#668274"
+  }
+]
